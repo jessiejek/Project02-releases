@@ -1,0 +1,24 @@
+{
+  "version": "0.2.57",
+  "min_version": null,
+  "released_at": "2026-12-04T16:21:39+00:00",
+  "notes": [
+    "feat(print): bigger, bold patient name on all printouts"
+  ],
+  "mac_arm64": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-0.2.57-arm64.zip",
+    "sha256": "b46d8490bd2ab4328da2f8d409084ccd790fb2d661f512efac06b560aee2fe01",
+    "size": 55573886
+  },
+  "mac_arm64_dmg": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-0.2.57-arm64.dmg",
+    "sha256": "ca575c649ee61b33bc328ba4d2fc13212a1664ded687905a3e0a52a911ef1e6b",
+    "size": 63049240
+  },
+  "rollout_percent": 100,
+  "win_x64": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-Setup-0.2.57.exe",
+    "sha256": "cfaca189266c1b537a6689e4426bfea8079bb0be9cbded8ae4b77bb5e94c2efc",
+    "size": 79933850
+  }
+}
