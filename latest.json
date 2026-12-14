@@ -1,0 +1,24 @@
+{
+  "version": "0.2.59",
+  "min_version": null,
+  "released_at": "2026-12-14T13:37:26+00:00",
+  "notes": [
+    "Merge fix/dx-inline-label"
+  ],
+  "mac_arm64": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-0.2.59-arm64.zip",
+    "sha256": "659a35827501200226e3212a695040a8e1cc93fa7cdb5164ed832d416a74b2b5",
+    "size": 55576833
+  },
+  "mac_arm64_dmg": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-0.2.59-arm64.dmg",
+    "sha256": "60a29b7bb91ddf09868096b08a0da241b0a021190ec711018f8b91a63bb754f3",
+    "size": 63050844
+  },
+  "rollout_percent": 100,
+  "win_x64": {
+    "url": "https://raw.githubusercontent.com/jessiejek/Project02-releases/main/downloads/ClinicNode-Setup-0.2.59.exe",
+    "sha256": "eaf4e4e0af2dfe60b1af783329623ca849c722c6a9cab344878475054b1d6c4b",
+    "size": 79966829
+  }
+}
